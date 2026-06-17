@@ -1,1 +1,5 @@
-
+mission 3 membuat web sederhana harisenin
+membuat nama domain web 
+memilih metode pembuatan (ngoding manual)
+mendesain ui/ux 
+pengujian web dan uji fungsionalitas
